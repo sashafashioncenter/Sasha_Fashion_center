@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sasha Fashion Center</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Georgia, serif;
+  background: #fff8fa;
+  color: #49313b;
+  text-align: center;
+}
+
+header {
+  background: linear-gradient(135deg, #8e3158, #d9789b);
+  color: white;
+  padding: 55px 15px;
+}
+
+header h1 {
+  font-size: 35px;
+  letter-spacing: 3px;
+  margin-bottom: 12px;
+}
+
+header p {
+  font-size: 17px;
+  letter-spacing: 1px;
+}
+
+nav {
+  background: #fff;
+  padding: 17px;
+  box-shadow: 0 2px 10px #ead9df;
+}
+
+nav a {
+  color: #8e3158;
+  text-decoration: none;
+  margin: 10px;
+  font-weight: bold;
+}
+
+section {
+  padding: 45px 20px;
+}
+
+h2 {
+  color: #a3446b;
+  font-size: 29px;
+  margin-bottom: 20px;
+}
+
+.welcome p {
+  max-width: 700px;
+  margin: 12px auto;
+  line-height: 1.8;
+  font-size: 17px;
+}
+
+.offer {
+  background: #f9e3ec;
+  padding: 30px 15px;
+  margin: 20px;
+  border-radius: 15px;
+}
+
+.offer h2 {
+  color: #9a315b;
+}
+
+.services {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 18px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.service {
+  background: white;
+  padding: 25px 15px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px #ead9df;
+}
+
+.service h3 {
+  color: #a3446b;
+  margin-bottom: 12px;
+}
+
+.button {
+  display: inline-block;
+  background: #a83e69;
+  color: white;
+  padding: 14px 28px;
+  text-decoration: none;
+  border-radius: 30px;
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+.button:hover {
+  background: #762746;
+}
+
+footer {
+  background: #713047;
+  color: white;
+  padding: 30px 15px;
+  line-height: 2;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>SASHA FASHION CENTER</h1>
+  <p>Elegance • Quality • Trust</p>
+  <p>Welcome to Sasha House</p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#services">Our Services</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section class="welcome" id="home">
+  <h2>A Beautiful Welcome to Sasha House</h2>
+
+  <p>
+    Welcome to Sasha Fashion Center, where style meets quality
+    and every customer is special.
+  </p>
+
+  <p>
+    Our mission is to bring happiness to your shopping experience
+    with beautiful collections, affordable prices and excellent service.
+  </p>
+
+  <p>
+    We believe that everyone deserves quality, comfort and elegance
+    at the best possible price.
+  </p>
+
+  <p>
+    Thank you for choosing Sasha House. Your trust is our biggest success!
+  </p>
+
+  <a class="button" href="https://wa.me/923434603902">
+    Contact Us on WhatsApp
+  </a>
+</section>
+
+<div class="offer">
+  <h2>Special Offer!</h2>
+  <h3>Get 15% OFF When You Buy 3 Suits!</h3>
+  <p>Enjoy shopping and save more with Sasha House.</p>
+</div>
+
+<section id="services">
+  <h2>Why Choose Sasha House?</h2>
+
+  <div class="services">
+
+    <div class="service">
+      <h3>Affordable Prices</h3>
+      <p>Beautiful shopping experience at prices lower than the market.</p>
+    </div>
+
+    <div class="service">
+      <h3>Fast Home Delivery</h3>
+      <p>We aim to deliver your order within 24 hours.</p>
+    </div>
+
+    <div class="service">
+      <h3>Check Your Parcel</h3>
+      <p>Open your parcel and check your order.</p>
+    </div>
+
+    <div class="service">
+      <h3>Return Facility</h3>
+      <p>Returns are available according to our store policy.</p>
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <h2>Thank You for Visiting!</h2>
+  <p>We appreciate your love and support.</p>
+  <p>Shop with confidence. Shop with Sasha House!</p>
+</section>
+
+<footer id="contact">
+  <h2 style="color:white;">SASHA FASHION CENTER</h2>
+  <p>Proprietor: Sasha Sajjad</p>
+  <p>WhatsApp: 0343-4603902</p>
+  <p>Thank you for being part of our family.</p>
+  <p>© 2026 Sasha Fashion Center. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
