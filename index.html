@@ -1,0 +1,391 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sasha House | Fashion Collection</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+font-family:'Poppins',sans-serif;
+background:#fff5f8;
+color:#563346;
+}
+
+header{
+background:linear-gradient(135deg,#8e365c,#c66d91);
+color:white;
+text-align:center;
+padding:45px 15px;
+}
+
+header h1{
+font-size:clamp(38px,8vw,60px);
+font-weight:800;
+}
+
+header p{
+margin-top:10px;
+font-size:15px;
+}
+
+nav{
+background:#fff;
+padding:15px;
+text-align:center;
+position:sticky;
+top:0;
+z-index:10;
+box-shadow:0 3px 12px #00000010;
+}
+
+nav a{
+color:#944566;
+text-decoration:none;
+margin:0 12px;
+font-size:13px;
+font-weight:600;
+}
+
+.container{
+max-width:1100px;
+margin:auto;
+padding:35px 18px;
+}
+
+.welcome{
+text-align:center;
+padding:25px 10px;
+}
+
+.welcome h2{
+color:#a1476c;
+font-size:27px;
+margin-bottom:15px;
+}
+
+.welcome p{
+font-size:14px;
+line-height:2;
+max-width:750px;
+margin:auto;
+}
+
+.heading{
+text-align:center;
+color:#9b4568;
+font-size:27px;
+margin:35px 0 25px;
+}
+
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:22px;
+}
+
+.product{
+background:white;
+border-radius:18px;
+overflow:hidden;
+box-shadow:0 7px 22px #873b5a15;
+border:1px solid #f0dce5;
+transition:.3s;
+}
+
+.product:hover{
+transform:translateY(-5px);
+}
+
+.product img{
+width:100%;
+height:290px;
+object-fit:cover;
+display:block;
+background:#f9eaf0;
+}
+
+.product-info{
+padding:16px;
+text-align:center;
+}
+
+.product-info h3{
+color:#994565;
+font-size:17px;
+margin-bottom:8px;
+}
+
+.product-info p{
+font-size:13px;
+color:#806775;
+margin-bottom:12px;
+}
+
+.order{
+display:inline-block;
+background:#269d59;
+color:white;
+padding:10px 22px;
+border-radius:25px;
+text-decoration:none;
+font-size:13px;
+font-weight:600;
+}
+
+.offer{
+background:linear-gradient(135deg,#92365d,#d16c91);
+color:white;
+text-align:center;
+padding:35px 15px;
+border-radius:22px;
+margin-top:40px;
+}
+
+.offer h2{
+font-size:clamp(30px,6vw,45px);
+color:#fff0ce;
+margin:10px 0;
+}
+
+.offer p{
+font-size:15px;
+}
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+gap:16px;
+margin-top:25px;
+}
+
+.service{
+background:white;
+padding:22px 15px;
+border-radius:16px;
+text-align:center;
+border:1px solid #efd9e3;
+}
+
+.service .icon{
+font-size:30px;
+margin-bottom:10px;
+}
+
+.service h3{
+color:#a1476c;
+font-size:16px;
+margin-bottom:8px;
+}
+
+.service p{
+font-size:12px;
+line-height:1.8;
+color:#765d6b;
+}
+
+.contact{
+text-align:center;
+padding:40px 10px;
+}
+
+.contact h2{
+color:#994565;
+margin-bottom:12px;
+}
+
+.contact p{
+font-size:14px;
+margin-bottom:18px;
+}
+
+.whatsapp{
+display:inline-block;
+background:#20a65a;
+color:white;
+text-decoration:none;
+padding:13px 28px;
+border-radius:30px;
+font-weight:600;
+}
+
+footer{
+background:#74334e;
+color:white;
+text-align:center;
+padding:28px 15px;
+font-size:13px;
+line-height:2;
+}
+
+footer strong{
+color:#ffe3b5;
+}
+
+@media(max-width:500px){
+nav a{margin:0 5px;font-size:11px}
+.product img{height:260px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>SASHA HOUSE</h1>
+<p>Welcome to Our Fashion World!</p>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#collection">Collection</a>
+<a href="#services">Services</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section class="container welcome" id="home">
+<h2>Welcome to Sasha House!</h2>
+
+<p>
+Aapki pasand ke khoobsurat kapray, ab ek hi jagah!
+Sasha House par ladies aur bachon ke liye har tarah ke
+pyaray kapray, latest designs aur achi variety available hai.
+</p>
+</section>
+
+<section class="container" id="collection">
+
+<h2 class="heading">Our Beautiful Collection</h2>
+
+<div class="products">
+
+<div class="product">
+<img src="1797241999851.jpg" alt="Ladies Dress"
+onerror="this.alt='Image not found - check filename'">
+<div class="product-info">
+<h3>Ladies Collection</h3>
+<p>Beautiful designs and latest fashion.</p>
+<a class="order" href="https://wa.me/923434603902?text=I%20want%20to%20order%20this%20dress" target="_blank">Order Now</a>
+</div>
+</div>
+
+<div class="product">
+<img src="1797242002023.jpg" alt="Fashion Dress">
+<div class="product-info">
+<h3>Special Collection</h3>
+<p>Stylish dresses for every occasion.</p>
+<a class="order" href="https://wa.me/923434603902?text=I%20want%20to%20order%20this%20dress" target="_blank">Order Now</a>
+</div>
+</div>
+
+<div class="product">
+<img src="IMG-20261214-WA8605.jpg" alt="Ladies Suit">
+<div class="product-info">
+<h3>Latest Designs</h3>
+<p>Beautiful suits at affordable prices.</p>
+<a class="order" href="https://wa.me/923434603902?text=I%20want%20to%20order%20this%20dress" target="_blank">Order Now</a>
+</div>
+</div>
+
+<div class="product">
+<img src="IMG-20261214-WA2351.jpg" alt="Children Clothes">
+<div class="product-info">
+<h3>Children Collection</h3>
+<p>Lovely clothes for little ones.</p>
+<a class="order" href="https://wa.me/923434603902?text=I%20want%20to%20order%20this%20dress" target="_blank">Order Now</a>
+</div>
+</div>
+
+<div class="product">
+<img src="IMG-20261214-WA7591.jpg" alt="Fashion Collection">
+<div class="product-info">
+<h3>Fashion Collection</h3>
+<p>New styles and beautiful variety.</p>
+<a class="order" href="https://wa.me/923434603902?text=I%20want%20to%20order%20this%20dress" target="_blank">Order Now</a>
+</div>
+</div>
+
+<div class="product">
+<img src="1797242007140.jpg" alt="Special Dress">
+<div class="product-info">
+<h3>Special Designs</h3>
+<p>Your favourite styles in one place.</p>
+<a class="order" href="https://wa.me/923434603902?text=I%20want%20to%20order%20this%20dress" target="_blank">Order Now</a>
+</div>
+</div>
+
+</div>
+
+<div class="offer">
+<p>✨ SPECIAL SHOPPING OFFER ✨</p>
+<h2>15% OFF</h2>
+<p><strong>Special Offer: Get 15% OFF When You Buy 3 Suits!</strong></p>
+</div>
+
+</section>
+
+<section class="container" id="services">
+
+<h2 class="heading">Hamari Khaas Sahuliyat</h2>
+
+<div class="services">
+
+<div class="service">
+<div class="icon">🚚</div>
+<h3>24 Hours Delivery</h3>
+<p>Aapka order 24 ghanton ke andar aapke ghar pohanch jayega.</p>
+</div>
+
+<div class="service">
+<div class="icon">📦</div>
+<h3>Open Parcel</h3>
+<p>Parcel khol kar apna order check kar sakte hain.</p>
+</div>
+
+<div class="service">
+<div class="icon">↩️</div>
+<h3>Return Facility</h3>
+<p>Return ki sahulat hamari policy ke mutabiq available hai.</p>
+</div>
+
+<div class="service">
+<div class="icon">💖</div>
+<h3>Affordable Prices</h3>
+<p>Behtareen designs ab market se bhi kam prices mein!</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="container contact" id="contact">
+
+<h2>Ready to Place Your Order?</h2>
+
+<p>
+Apni pasand ka design select karein aur aaj hi
+apna order book karein!
+</p>
+
+<a class="whatsapp"
+href="https://wa.me/923434603902"
+target="_blank">
+Order on WhatsApp
+</a>
+
+</section>
+
+<footer>
+<p><strong>SASHA HOUSE</strong></p>
+<p>Special Offer: Get 15% OFF When You Buy 3 Suits!</p>
+<p>Proprietor: Sasha Sajjad</p>
+<p>Thank You for Visiting!</p>
+</footer>
+
+</body>
+</html>
