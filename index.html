@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sasha Fashion Center</title>
+<style>
+body{
+ margin:0;
+ background:#faf7f2;
+ font-family:Arial;
+ color:#333;
+}
+header{
+ background:#641e32;
+ color:white;
+ text-align:center;
+ padding:25px;
+}
+h2{
+ text-align:center;
+ color:#641e32;
+ margin:30px 5px;
+}
+.products{
+ display:grid;
+ grid-template-columns:repeat(2,1fr);
+ gap:15px;
+ padding:12px;
+ max-width:850px;
+ margin:auto;
+}
+.card{
+ background:white;
+ border-radius:12px;
+ overflow:hidden;
+ text-align:center;
+ box-shadow:0 3px 10px #ddd;
+ padding-bottom:18px;
+}
+.card img{
+ width:100%;
+ height:260px;
+ object-fit:contain;
+ background:#fff;
+}
+.card h3{color:#641e32}
+.card p{font-size:14px}
+.order{
+ display:inline-block;
+ background:#168348;
+ color:white;
+ text-decoration:none;
+ padding:11px 18px;
+ border-radius:25px;
+}
+footer{
+ background:#641e32;
+ color:white;
+ text-align:center;
+ padding:22px;
+ margin-top:30px;
+}
+@media(max-width:450px){
+ .products{grid-template-columns:1fr 1fr}
+ .card img{height:190px}
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>SASHA FASHION CENTER</h1>
+<p>Pakistani Ladies Collection</p>
+</header>
+
+<h2>Our Beautiful 3-Piece Suits</h2>
+
+<div class="products">
+
+<div class="card">
+<img src="images/suit1.jpg" alt="Pink 3 Piece Suit">
+<h3>Pink 3-Piece Suit</h3>
+<p>Shirt + Trouser + Dupatta</p>
+<a class="order" href="https://wa.me/923434603902?text=Pink%20Suit">Order Now</a>
+</div>
+
+<div class="card">
+<img src="images/suit2.jpg" alt="Blue Printed Suit">
+<h3>Blue Printed Suit</h3>
+<p>Shirt + Trouser + Dupatta</p>
+<a class="order" href="https://wa.me/923434603902?text=Blue%20Suit">Order Now</a>
+</div>
+
+<div class="card">
+<img src="images/suit3.jpg" alt="Cream Embroidered Suit">
+<h3>Cream Embroidered Suit</h3>
+<p>Shirt + Trouser + Dupatta</p>
+<a class="order" href="https://wa.me/923434603902?text=Cream%20Suit">Order Now</a>
+</div>
+
+<div class="card">
+<img src="images/suit4.jpg" alt="Green Floral Suit">
+<h3>Green Floral Suit</h3>
+<p>Shirt + Trouser + Dupatta</p>
+<a class="order" href="https://wa.me/923434603902?text=Green%20Suit">Order Now</a>
+</div>
+
+</div>
+
+<footer>
+<h2 style="color:white">SASHA FASHION CENTER</h2>
+<p>WhatsApp: 0343-4603902</p>
+<a class="order" href="https://wa.me/923434603902">Contact Us</a>
+</footer>
+
+</body>
+</html>
